@@ -1,0 +1,61 @@
+
+.header{
+    border: 2px solid blue;
+    background: lightpink;
+    padding: 4px;
+    margin-bottom: 15px;
+    color: black;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px blue;
+
+}
+.container{
+    background: #f8fafc;
+    padding: 30px;
+    width: 500px;
+    border-radius:  15px;
+    box-shadow: 0px 0px 20px black;
+    border: solid cyan;
+   margin: auto;
+}
+label{
+    font-weight: bold;
+
+}
+
+
+input,select{
+    width: 100%;
+    padding: 10px;
+    border: 2px solid darkcyan;
+    border-radius: 5px;
+    outline: none;
+    transition: 0.3s;
+
+}
+input:focus,select:focus{
+    border: 2px solid blue;
+    background: #e0f2fe;
+    box-shadow: 0px 0px 10px blue ;
+}
+.btn{
+   text-align: center;
+}
+
+.Register{
+    background: green;
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+}
+
+.Reset{
+    background: red;
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+}
+
